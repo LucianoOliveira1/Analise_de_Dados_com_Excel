@@ -1,0 +1,22 @@
+27/11
+
+Base Original (Power Query)
+- Dados importados para nova pasta de trabalho sem detecção automática de tipo de dados;
+- Consulta renomeada para "02_Base_Original";
+- Primeira linha transformada em cabeçalho;
+- Consulta mantida apenas como consulta, não será importada para a pasta de trabalho para não pesar na pasta de trabalho;
+
+Base Tratada (Power Query)
+- Consulta duplicada como referencia e nomeada como "03_Base_Tratada";
+- Alterações dos tipos de dados:
+-- Coluna Quantity = Número Inteiro;
+-- Coluna Sales = Número Decimal com base na localidade Inglês (Estados Unidos);
+-- Coluna Discount = Número Decimal com base na localidade Inglês (Estados Unidos);
+-- Coluna Profit = Número Decimal com base na localidade Inglês (Estados Unidos);
+- Colunas Ship Mode, Country, City, State e postal Code serão removidas da base tratada pois não são necessárias para responder as perguntas de negócio;
+- Criado a coluna "Discount Range" para determinar a faixa de desconto;
+
+Base Tratada (Tabela)
+- Colunas Sales e Profit formatadas como Moeda com duas casa decimais;
+- Coluna Discount formatada como Porcentagem sem casas decimais;
+- Formatação condicional aplicada a coluna Profit sendo, vermelho claro para valores negativos (< 0) e amarelo claro para valores zerados (= 0);

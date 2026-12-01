@@ -1,0 +1,9 @@
+POWER QUERY
+
+- Coluna Condicional Discount Range:
+each 
+if [Discount] > 0 and [Discount] <= 0.2 then "Low"
+else if [Discount] > 0.2 and [Discount] <= 0.4 then "Moderate"
+else if [Discount] > 0.4 and [Discount] <= 0.6 then "High"
+else if [Discount] > 0.6 then "Very High"
+else "No Discount"
