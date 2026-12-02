@@ -19,3 +19,9 @@ else "Break-Even"
 
 - Quantidade de Prejuízo por Faixa de Desconto:
 =CONT.SES(Base_Tratada[Discount Range];Faixa de Desconto;Base_Tratada[Financial Result]; "Loss")
+
+- % Geral da Quantidade de Lucros Negativos por Faixa de desconto:
+=M3/$M$8
+
+- % de Lucros Negativos em cada faixa de desconto:
+=CONT.SES(Base_Tratada[Discount Range];J3;Base_Tratada[Financial Result]; "Loss")/CONT.SE(Base_Tratada[Discount Range];J3)

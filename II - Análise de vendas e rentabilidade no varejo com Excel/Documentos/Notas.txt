@@ -25,6 +25,7 @@ Pasta de Trabalho > Guia 02_Base_Tratada:
 -- Formatação condicional aplicada a coluna Profit sendo, vermelho claro para valores negativos (< 0), amarelo claro para valores zerados (= 0) e verde para valores positivos maiores que zero (> 0);
 
 01/12
+
 - Criação da Guia 03_Analise;
 
 Power Query > Consulta Base Tratada:
@@ -64,3 +65,23 @@ Pasta de Trabalho > Guia 03_Analise
 --- Lucro = Sum de Profit;
 --- Margem Lucro = Campo Calculado Margem (Profit / Sales);
 --- Qtd. Lucro Negativo = Calculado fora da tabela dinâmica com base na formula CONT.SES;
+
+02/12
+
+- Criação da Guia 04_Dashboard;
+
+- Tabela Dinâmica Analise_Desconto:
+-- Inclusão das colunas:
+--- % = Qtd. de Lucros Negativos da Faixa / Total de Lucros Negativos. Determina o % Geral de Lucro Negativo por Faixa. Coluna fora da tabela;
+--- % de Lucro Negativ = Qtd. de Lucros Negativos da Faixa / Total de Valores da Faixa. Determina a % de valores naquela faixa que são lucros negativos. Coluna fora da tabela;
+
+- Criação da Tabela Dinâmica regiao_segmento;
+-- Colunas:
+--- Segmento = Region + Segment;
+--- Vendas = Sum da Sales;
+--- % das Vendas = Sales com o valor mostrado como % do Total Geral;
+--- Qtd. = Sum de Quantity;
+--- % de Qtd. = Quantity com o valor mostrado como % do Total Geral;
+--- Lucro = Sum de Profit;
+--- % dos Lucros = Profit com o valor mostrado como % do Total Geral;
+--- Margem de Lucro = Campo calculado Margem;
