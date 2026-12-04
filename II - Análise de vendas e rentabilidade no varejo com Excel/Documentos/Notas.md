@@ -132,3 +132,25 @@
   - Quantidade Vendida;
 
 - Inclusão de icones e formatação de cores e tamanhos dos cartões;
+
+
+
+# 04/12/2026
+
+### **Pasta de Trabalho**
+
+##### Guia 04_Dashboard
+
+- Criação de area para segmentação de dados/filtros:
+
+  - Region;
+
+  - Segment;
+
+  - Category;
+
+  - Sub-Category;
+
+  - Discount Range;
+
+  - Financial Result;
