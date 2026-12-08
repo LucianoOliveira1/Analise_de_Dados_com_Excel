@@ -133,8 +133,6 @@
 
 - Inclusão de icones e formatação de cores e tamanhos dos cartões;
 
-
-
 # 04/12/2026
 
 ### **Pasta de Trabalho**
@@ -154,3 +152,43 @@
   - Discount Range;
 
   - Financial Result;
+
+# 08/12/2026
+
+### <span style="color:White">Pasta de Trabalho</span>
+
+##### Guia 04_Dashboard
+
+- Criação dos Graficos das perguntas de Negócio:
+
+  - Desempenho comercial
+
+    - Total de Vendas por Categoria + % de Participação no Total;
+
+    - Sub Categorias MAIS Vendidas;
+
+    - Sub Categorias MENOS Vendidas;
+
+    - % de no Total de Vendas por Sub Categoria;
+
+    - Total de Vendas por Sub Categoria;
+
+  - Rentabilidade
+
+    - Lucro por Categoria e Sub Categoria;
+
+    - Margem de Lucro por Categoria;
+
+    - Taxa de Registros com Prejuizo por Categoria;
+
+    - Lucro e Margem por Regiões;
+
+    - Margem de Lucro por Sub Categoria;
+
+  - Descontos
+
+    - Margem e Lucro Total por Faixa de Desconto;
+
+    - Total de Registros com Prejuizo por Faixa de Desconto;
+
+    - Taxa de Registros com Prejuizo por Faixa de Desconto;
