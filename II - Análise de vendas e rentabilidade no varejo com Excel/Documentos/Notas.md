@@ -192,3 +192,17 @@
     - Total de Registros com Prejuizo por Faixa de Desconto;
 
     - Taxa de Registros com Prejuizo por Faixa de Desconto;
+
+#  09/12/2026
+
+### <span style="color:White">Pasta de Trabalho</span>
+
+##### Guia 04_Dashboard
+
+- Criação dos Graficos das perguntas de Negócio:
+
+  - Descontos
+
+    - Faixa de Desconto e Margem de Lucro por Categoria;
+
+    - Faixa de Desconto e Margem de Lucro por Sub Categoria;
