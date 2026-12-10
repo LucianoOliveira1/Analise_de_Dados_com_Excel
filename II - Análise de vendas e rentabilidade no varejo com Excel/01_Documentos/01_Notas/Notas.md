@@ -206,3 +206,17 @@
     - Faixa de Desconto e Margem de Lucro por Categoria;
 
     - Faixa de Desconto e Margem de Lucro por Sub Categoria;
+
+#  10/12/2026
+
+### <span style="color:White">Pasta de Trabalho</span>
+
+##### Guia 03_Analise
+
+- Tabelas dinamicas de analise refeitas;
+
+- Criado tabelas auxiliares de totais;
+
+##### Guia 04_Dashboard
+
+- Dashboard refeito até a primeira pergunta da categoria de desconto;
