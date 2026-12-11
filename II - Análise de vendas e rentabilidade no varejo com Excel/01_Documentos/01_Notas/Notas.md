@@ -220,3 +220,14 @@
 ##### Guia 04_Dashboard
 
 - Dashboard refeito até a primeira pergunta da categoria de desconto;
+
+
+
+#  11/12/2026
+
+### <span style="color:White">Pasta de Trabalho</span>
+
+##### Guia 04_Dashboard
+
+- Finalizado a seção de Descontos;
+- Iniciado a seção de Região e Segmento, estando pendente de realização as visualizações das perguntas 2 e 3 do item 4.4;
