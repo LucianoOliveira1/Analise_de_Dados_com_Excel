@@ -24,10 +24,18 @@ Em relação a margem, Tchnology e Office Supplies empatam com 17% cada uma, enq
 
 #### Analise da Margem de Furniture
 
-Furniture possui o menor lucro entre as tres categorias e apenas 2% de margem, mas fatura mais que Office Suplies e vende mais que Technology;
+Furniture fatura mais que Office Suplies e vende mais que Technology, mas possui o menor lucro entre as tres categorias e apenas 2% de margem;
 
 O percentual de aplicação de desconto para a categoria é de aproximadamente 25%, ficando atras apenas de Office Suplies (56%);
 
 Esses 25% se divedem entre as faixas Low (14%), Moderate (6%) e High (4%). Quando comparamentos com a categoria Office Supplies, Funiture aplica 29% menos descontos baixos (Low) e 13% menos descontos muito altos (Very High). Porém, aplica mais descontos Médio (Moderate) e Altos (High);
 
-Quando analisamos qual o impacto desses valores no lucro, temos que:
+- Lucro X Prejuizo por Faixas de Desconto
+
+  Lucro
+
+  Apesar de possuir mais registros na base, Furniture é a categoria com a menor taxa de registros com lucro positivo entre as tres categorias (65%), cerca de 20% a menos que Office Supplies e Technology;
+
+  Outro ponto de destaque é o fato da categoria (Furniture) possuir uma receita média de $92,43, cerca de 33% maior que Office Supplies. Quando comparamos o lucro entre essas mesas categorias, Furniture tem um lucro 15% menor que Office Supplies;
+
+- Existe equilibrio na aplicação de descontos entre Sub Categorias, Segmento e Região?
